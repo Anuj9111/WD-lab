@@ -1,0 +1,23 @@
+body{
+    font-family:Roboto;
+    background-color: lightblue;
+    color:red;
+
+}
+h1{
+    color:yellow;
+
+}
+.form-card{
+    width:400px;
+    margin:20px auto;
+    padding:10px;
+    background:white;
+    border:1px solid grey;
+    border-radius:8px;
+    box-shadow-top:0 2px 4px rgb(0,0 ,0);
+
+}
+.anuj{
+
+}

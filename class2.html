@@ -1,0 +1,91 @@
+<!-- full Name
+Email
+Password & confirm Password
+gender(Radio Button)
+Hobbie(Checkboxes)
+Course
+Address(TextArea)
+submit & Reset Buttons -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration</title>
+    <link rel="stylesheet" href="class2.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+
+<body>  
+    <h1 align="center">STUDENT REGISTRATION FORM</h1>
+    <form class="form-card">
+    <table >
+        <tr>
+            <th class="anuj">Full Name:</th>
+            <td><input type="text" placeholder="Enter your full name"></td>
+        </tr>
+        <tr>
+            <th>Email:</th>
+            <td><input type="Email " placeholder="Enter you email id"></td>
+        </tr>
+        <tr>
+            <th>Password</th>
+            <td><input type="password"></td>
+        </tr>
+        
+        <tr>
+            <th>Select your gender</th>
+            <td>
+                <input type="radio" id="male" name="gender">
+                <label for="male">Male</label><br>
+                <input type="radio" id="female" name="gender">
+                <label for="female">Female</label><br>
+                
+
+            </td>
+        </tr>
+        <tr>
+            <th>Hobbie</th>
+            <td>
+                <input type="checkbox" id="read" name="hoddy">
+                <label for="red">Reading</label><br>
+                <input type="checkbox" id="=playing" name="hobby">
+                <label for="Playing">Playing</label><br>
+            </td>
+        </tr>
+        <tr>
+            <th>Course</th>
+            <td>
+            <select name="course" id="course" multiple size="4">
+            <option value="BTech">B.Tech</option>
+            <option value="BCA">BCA</option>
+            <option value="BSc">BSc</option>
+            <option value="BA">BA</option>
+            </select>
+            </td>
+        </tr>   
+        
+        <tr>
+            <th>Address:</th>
+            <td><textarea id="message" name="message" rows="6" cols="40"></textarea><br>
+                <input type="submit" value="Send"><BR></td>
+        </tr>
+
+        <tr>
+            <td colspan="2">
+               <input type="submit" value="Submit">
+                <input type="reset" value="Reset">
+            </td>
+        </tr>
+
+    </table></form>
+     
+    
+
+</body>
+</html  >
+
+
